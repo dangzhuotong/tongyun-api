@@ -3,6 +3,20 @@
 > **本地优先 · 纯文本驱动 · Git 原生协作的 API 调试桌面客户端**  
 > 支持 **IntelliJ `.http` / `.rest`** 规范与 **JSON 纯文本用例集** 双重协议，零云端账号绑定，数据留在本机仓库，天然支持 Git 分支管理与 Pull Request 审查。
 
+![tongyun-api v0.2.1：向演示接口发送 GET 请求，返回 200](docs/images/tongyun-api-v0.2.1.png)
+
+## 下载安装
+
+当前可下载版本是 [v0.2.1](https://github.com/dangzhuotong/tongyun-api/releases/latest)，在 Releases 里按系统选安装包：
+
+| 系统 | 安装包 |
+| --- | --- |
+| Windows | [`tongyun-api_0.2.1_x64-setup.exe`](https://github.com/dangzhuotong/tongyun-api/releases/download/v0.2.1/tongyun-api_0.2.1_x64-setup.exe)（推荐），或 [`tongyun-api_0.2.1_x64_en-US.msi`](https://github.com/dangzhuotong/tongyun-api/releases/download/v0.2.1/tongyun-api_0.2.1_x64_en-US.msi) |
+| macOS | [`tongyun-api_0.2.1_universal.dmg`](https://github.com/dangzhuotong/tongyun-api/releases/download/v0.2.1/tongyun-api_0.2.1_universal.dmg)，支持 Apple Silicon 与 Intel |
+| Linux | [`tongyun-api_0.2.1_amd64.AppImage`](https://github.com/dangzhuotong/tongyun-api/releases/download/v0.2.1/tongyun-api_0.2.1_amd64.AppImage) 或 [`tongyun-api_0.2.1_amd64.deb`](https://github.com/dangzhuotong/tongyun-api/releases/download/v0.2.1/tongyun-api_0.2.1_amd64.deb) |
+
+截图来自已发布的 v0.2.1，请求发往公开演示服务。
+
 ---
 
 ## ✨ 核心特性
